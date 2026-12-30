@@ -21,13 +21,20 @@ TRACKED_MODELS = {
 # 2. Free RSS sources (no API keys required)
 RSS_FEEDS = [
     # Written tech review sites
+    # Written tech review sites
     {"name": "GSMArena", "type": "article", "url": "https://www.gsmarena.com/rss-news-reviews.php3"},
     {"name": "Android Authority", "type": "article", "url": "https://www.androidauthority.com/feed/"},
-    # YouTube channels (replace/add any channel_id you trust)
-    # To find a channel_id: open channel page -> View Page Source -> search "channel_id"
+    {"name": "TechRadar", "type": "article", "url": "https://www.techradar.com/rss"},
+    {"name": "9to5Google", "type": "article", "url": "https://9to5google.com/feed/"},
+    {"name": "9to5Mac", "type": "article", "url": "https://9to5mac.com/feed/"},
+
+    # YouTube tech review channels
     {"name": "MKBHD", "type": "youtube", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCBJycsmduvYEL83R_U4JriQ"},
     {"name": "GSMArena Official", "type": "youtube", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCbLq9tsbo8peV22VxbDAfXA"},
     {"name": "Mrwhosetheboss", "type": "youtube", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCMiJRAwDNSNzuYeN2uWa0pA"},
+    {"name": "Dave2D", "type": "youtube", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCVYamHliCI9rw1tHR1xbkfw"},
+    {"name": "Linus Tech Tips", "type": "youtube", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCXuqSBlHAE6Xw-yeJA0Tunw"},
+    {"name": "The Verge", "type": "youtube", "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCddiUEpeqJcYeBxX1IVBKvQ"},
 ]
 
 # 3. Noise filters (drop giveaways, leaks, accessories, etc.)
